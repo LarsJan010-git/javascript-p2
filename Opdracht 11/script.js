@@ -1,16 +1,15 @@
-// Hier maken we de variabelen aan voor budget en product
-let budget = 100;
-let product = 60;
+let product = 60
+let budget = 100
 
-// Haal het element op budget op uit het HTML document
-let resultaat = document.getElementById("budget"); 
-
-if (budget >= product){ 
-   resultaat.innerHTML = "U heeft genoeg geld"; 
-   resultaat.style.color = "green"; 
+function check() {
+   if (budget >= product){
+      document.getElementById("text").innerText = "You can buy this product!"
+     
+      document.getElementById("text").style.color = "green"
+   }
+   else{
+      document.getElementById("text").innerText = "You cannot buy this product..."
+   document.getElementById("text").style.color = "red"}
 }
 
-else{
-   resultaat.innerHTML = "Helaas, U heeft niet genoeg geld"; 
-   resultaat.style = "red"; 
-}
+
